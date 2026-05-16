@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>مسألة تقطيع القضيب الحديدي</h1>
+      <p>أدخل أسعار الأطوال (افصل بينها بفاصلة أو مسافة):</p>
+
+      <div class="input-section">
+        <label for="prices">الأسعار (تبدأ من طول 1):</label>
+        <input
+          type="text"
+          id="prices"
+          value="1, 5, 8, 9, 10, 17, 17, 20"
+          placeholder="مثال: 1, 5, 8, 9"
+        />
+        <button onclick="calculateRodCutting()">احسب أقصى ربح</button>
+      </div>
+
+      <div class="result-section" id="resultCard" style="display: none">
+        <h2>النتيجة:</h2>
+        <p id="maxProfit">أقصى ربح:</p>
+        <p id="cutsNeeded">الأطوال الناتجة عن التقطيع:</p>
+        <div id="visualRod" class="rod-container"></div>
+      </div>
+    </div>
+    <script type="module" src="./dist/index.js"></script>
+  </body>
+</html>
